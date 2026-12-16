@@ -1,0 +1,22 @@
+# Numerical computation and data processing
+numpy
+pandas
+scipy
+
+# EEG signal processing
+mne
+pyrasa==1.1.1
+
+# Visualization
+matplotlib
+
+# Statistical analysis
+statsmodels
+
+# Machine learning
+scikit-learn
+imbalanced-learn
+joblib
+
+# Excel file handling
+openpyxl
